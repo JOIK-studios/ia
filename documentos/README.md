@@ -5,7 +5,9 @@ Esta carpeta centraliza la documentación del asistente para facilitar su manten
 ## Índice
 - [`fases/fase_0_a_5_resumen.md`](./fases/fase_0_a_5_resumen.md): resumen ejecutivo de lo entregado en las fases 0 a 5.
 - [`arquitectura/mvp_actual.md`](./arquitectura/mvp_actual.md): arquitectura actual del MVP y límites conocidos.
-- [`operacion/proximos_pasos.md`](./operacion/proximos_pasos.md): backlog recomendado para escalar después de fase 5.
+- [`arquitectura/proximos_pasos.md`](./arquitectura/proximos_pasos.md): backlog recomendado para escalar después de fase 5.
+- [`operacion/plan_fases_5_1_a_8.md`](./operacion/plan_fases_5_1_a_8.md): plan operativo por fases desde 5.1 hasta 8.
+- [`operacion/evaluacion_prototipo_monika.md`](./operacion/evaluacion_prototipo_monika.md): evaluación técnica del prototipo compartido y propuesta de integración.
 
 ## Convención de actualización
 1. Cualquier cambio funcional debe reflejarse en al menos un archivo de esta carpeta.
