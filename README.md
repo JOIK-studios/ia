@@ -49,6 +49,16 @@ python3 scripts/init_db.py
 ./scripts/demo_fase5.sh
 ```
 
+
+## Carga masiva de conocimiento (Q/A)
+Para evitar enseñar manualmente una por una, puedes cargar listas desde consola:
+
+```bash
+python3 scripts/cargar_conocimiento.py --input data/conocimiento_seed.txt
+```
+
+Formatos soportados: `.jsonl`, `.csv`, `.txt` (en `.txt` usa `pregunta|respuesta` o tab).
+
 ## Probar endpoint de voz
 ```bash
 curl -s -X POST http://localhost:5000/voice/chat \

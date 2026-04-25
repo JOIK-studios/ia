@@ -1,0 +1,4 @@
+# pregunta|respuesta
+cuantos dias tiene la semana|7
+capital de francia|París
+cuantos meses tiene un año|12

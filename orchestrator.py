@@ -9,6 +9,7 @@ from typing import Any
 
 from db import DB_PATH, execute, init_db
 from intents import detect_intent
+from learning import answer_for
 from tools import crear_cliente, listar_clientes, registrar_historial, ver_historial
 
 logger = logging.getLogger(__name__)
@@ -161,8 +162,15 @@ def handle_turn(user_input: str, db_path: str = DB_PATH) -> dict:
                 respuesta = f"Error al ver historial: {tool_result.get('error')}"
 
         else:
-            ok = False
-            error_code = "UNKNOWN_INTENT"
+            learned = answer_for(text, db_path=db_path)
+            if learned:
+                intent = "qa_aprendida"
+                ok = True
+                error_code = None
+                respuesta = learned
+            else:
+                ok = False
+                error_code = "UNKNOWN_INTENT"
 
     except Exception as exc:  # hardening fase 4
         ok = False
