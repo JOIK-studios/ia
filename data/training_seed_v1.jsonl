@@ -1,0 +1,48 @@
+{"texto":"hola","intencion":"saludo","respuesta_esperada":"¡Hola! ¿Cómo te ayudo hoy?"}
+{"texto":"buenas","intencion":"saludo","respuesta_esperada":"¡Buenas! Dime qué necesitas."}
+{"texto":"hey asistente","intencion":"saludo","respuesta_esperada":"¡Hey! Listo para ayudarte."}
+{"texto":"saludos equipo","intencion":"saludo","respuesta_esperada":"¡Saludos! ¿Qué quieres hacer?"}
+{"texto":"hola, estas ahi?","intencion":"saludo","respuesta_esperada":"Sí, aquí estoy. ¿Qué hacemos?"}
+{"texto":"que tal","intencion":"saludo","respuesta_esperada":"¡Todo bien! ¿En qué te apoyo?"}
+
+{"texto":"ayuda","intencion":"ayuda","respuesta_esperada":"Comandos: crear cliente, listar clientes, registrar historial, ver historial."}
+{"texto":"que puedes hacer","intencion":"ayuda","respuesta_esperada":"Puedo crear/listar clientes y registrar/ver historial."}
+{"texto":"qué puedes hacer","intencion":"ayuda","respuesta_esperada":"Puedo ayudarte con clientes e historial."}
+{"texto":"comandos disponibles","intencion":"ayuda","respuesta_esperada":"Te paso los comandos disponibles del asistente."}
+{"texto":"necesito ayuda con el bot","intencion":"ayuda","respuesta_esperada":"Claro, te explico cómo usar los comandos."}
+{"texto":"como te uso","intencion":"ayuda","respuesta_esperada":"Usa instrucciones directas como 'crear cliente Ana'."}
+
+{"texto":"crear cliente Ana","intencion":"crear_cliente","respuesta_esperada":"Cliente creado: Ana."}
+{"texto":"registrar cliente Juan Perez","intencion":"crear_cliente","respuesta_esperada":"Cliente creado: Juan Perez."}
+{"texto":"nuevo cliente Maria","intencion":"crear_cliente","respuesta_esperada":"Cliente creado: Maria."}
+{"texto":"crea cliente Roberto","intencion":"crear_cliente","respuesta_esperada":"Cliente creado: Roberto."}
+{"texto":"por favor crear cliente Lucia","intencion":"crear_cliente","respuesta_esperada":"Listo, cliente Lucia creado."}
+{"texto":"quiero registrar cliente Carlos","intencion":"crear_cliente","respuesta_esperada":"Listo, cliente Carlos creado."}
+
+{"texto":"listar clientes","intencion":"listar_clientes","respuesta_esperada":"Aquí tienes la lista de clientes."}
+{"texto":"ver clientes","intencion":"listar_clientes","respuesta_esperada":"Mostrando clientes registrados."}
+{"texto":"mostrar clientes","intencion":"listar_clientes","respuesta_esperada":"Estos son los clientes actuales."}
+{"texto":"listar clientes 5","intencion":"listar_clientes","respuesta_esperada":"Mostrando hasta 5 clientes."}
+{"texto":"quiero ver los clientes","intencion":"listar_clientes","respuesta_esperada":"Claro, aquí va el listado."}
+{"texto":"me enseñas clientes","intencion":"listar_clientes","respuesta_esperada":"Sí, te muestro los clientes guardados."}
+
+{"texto":"registrar historial 1 1 1","intencion":"registrar_historial","respuesta_esperada":"Historial guardado para x1=1, x2=1, resultado=1."}
+{"texto":"guardar operacion 0 1 0","intencion":"registrar_historial","respuesta_esperada":"Operación guardada en historial."}
+{"texto":"guardar operación 1 0 0","intencion":"registrar_historial","respuesta_esperada":"Operación guardada correctamente."}
+{"texto":"registrar historial 0 0 0","intencion":"registrar_historial","respuesta_esperada":"Historial guardado."}
+{"texto":"registrar historial 0.2 0.9 0","intencion":"registrar_historial","respuesta_esperada":"Historial guardado con valores decimales."}
+{"texto":"guardar operacion 0.8 0.7 1","intencion":"registrar_historial","respuesta_esperada":"Registro añadido al historial."}
+
+{"texto":"ver historial","intencion":"ver_historial","respuesta_esperada":"Aquí tienes el historial de operaciones."}
+{"texto":"mostrar historial","intencion":"ver_historial","respuesta_esperada":"Mostrando historial registrado."}
+{"texto":"listar historial","intencion":"ver_historial","respuesta_esperada":"Listado de historial disponible."}
+{"texto":"ver historial 3","intencion":"ver_historial","respuesta_esperada":"Mostrando las últimas 3 operaciones."}
+{"texto":"quiero ver historial reciente","intencion":"ver_historial","respuesta_esperada":"Te muestro el historial reciente."}
+{"texto":"me enseñas el historial","intencion":"ver_historial","respuesta_esperada":"Sí, aquí está el historial."}
+
+{"texto":"blabla no se","intencion":"fallback","respuesta_esperada":"No entendí. Escribe 'ayuda' para ver comandos."}
+{"texto":"haz magia","intencion":"fallback","respuesta_esperada":"No entendí esa solicitud."}
+{"texto":"dime el clima","intencion":"fallback","respuesta_esperada":"Ese comando no está disponible por ahora."}
+{"texto":"quiero comprar bitcoin","intencion":"fallback","respuesta_esperada":"No tengo ese flujo habilitado."}
+{"texto":"pon musica","intencion":"fallback","respuesta_esperada":"No entendí. Puedo ayudarte con clientes e historial."}
+{"texto":"asdfgh","intencion":"fallback","respuesta_esperada":"No entendí tu solicitud."}
